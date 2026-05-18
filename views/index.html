@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confeitaria Doces Sonhos — Bolos artesanais, doces finos e sobremesas feitas com amor.">
+    <title>Confeitaria Doces Sonhos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+
+    <!-- ===== CABEÇALHO ===== -->
+    <header class="cabecalho" id="cabecalho">
+        <a href="#inicio" class="logo" aria-label="Doces Sonhos - Página inicial">
+            <span class="logo-icone" aria-hidden="true">✦</span>
+            <span class="logo-texto">Doces Sonhos</span>
+        </a>
+        <nav aria-label="Navegação principal">
+            <ul class="nav-lista">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Menu</a></li>
+                <li><a href="#sobre">Nossa História</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <button class="nav-mobile-btn" aria-label="Abrir menu" aria-expanded="false" id="btn-menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section id="inicio" class="hero" aria-label="Seção principal">
+            <div class="hero-decoracao" aria-hidden="true">
+                <span class="deco-circulo deco-circulo--1"></span>
+                <span class="deco-circulo deco-circulo--2"></span>
+                <span class="deco-sprinkle" style="--x:15%;--y:20%;--r:25deg;">✦</span>
+                <span class="deco-sprinkle" style="--x:80%;--y:30%;--r:-15deg;">✿</span>
+                <span class="deco-sprinkle" style="--x:10%;--y:70%;--r:45deg;">❋</span>
+                <span class="deco-sprinkle" style="--x:85%;--y:65%;--r:-30deg;">✦</span>
+            </div>
+            <div class="hero-conteudo animar">
+                <p class="hero-subtitulo">Confeitaria Artesanal desde 2018</p>
+                <h1>A vida é mais doce<br><em>com amor e açúcar</em></h1>
+                <p class="hero-descricao">Bolos artesanais, doces finos e sobremesas feitas com ingredientes selecionados e muito carinho — direto da nossa cozinha para a sua mesa.</p>
+                <div class="hero-acoes">
+                    <a href="#produtos" class="botao botao--primario">Ver o Menu</a>
+                    <a href="#contato" class="botao botao--ghost">Fazer um Pedido</a>
+                </div>
+            </div>
+            <div class="hero-imagem animar" aria-hidden="true">
+                <div class="hero-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700&q=80" alt="Bolo de chocolate com ganache belga">
+                    <div class="hero-img-badge">
+                        <span>✦</span>
+                        <p>Feito com<br>amor</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FAIXA DE DESTAQUES ===== -->
+        <div class="faixa-destaques" aria-hidden="true">
+            <div class="faixa-track">
+                <span>✦ Ingredientes Selecionados</span>
+                <span>✿ Feito na Hora</span>
+                <span>❋ Encomendas Especiais</span>
+                <span>✦ Receitas de Família</span>
+                <span>✿ Entrega na Sua Porta</span>
+                <span>❋ Sem Conservantes</span>
+                <span>✦ Ingredientes Selecionados</span>
+                <span>✿ Feito na Hora</span>
+                <span>❋ Encomendas Especiais</span>
+                <span>✦ Receitas de Família</span>
+                <span>✿ Entrega na Sua Porta</span>
+                <span>❋ Sem Conservantes</span>
+            </div>
+        </div>
+
+        <!-- ===== PRODUTOS ===== -->
+        <section id="produtos" class="produtos-secao">
+            <div class="secao-cabecalho animar">
+                <p class="secao-label">Nossas Criações</p>
+                <h2>Nossas Delícias</h2>
+                <p class="secao-desc">Cada peça é criada com dedicação, usando ingredientes de primeira qualidade e as melhores técnicas da confeitaria artesanal.</p>
+            </div>
+
+            <div class="produtos-grid">
+
+                <article class="card-produto animar">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Bolo Supremo de Chocolate" loading="lazy">
+                        <span class="card-tag">Mais Pedido</span>
+                    </div>
+                    <div class="card-corpo">
+                        <h3>Bolo Supremo de Chocolate</h3>
+                        <p>Massa fofinha, recheio cremoso de brigadeiro gourmet e cobertura de ganache belga derretido.</p>
+                        <div class="card-rodape">
+                            <span class="preco">R$ 85<small>,00</small></span>
+                            <a href="#contato" class="botao botao--pequeno">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto animar">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80" alt="Cheesecake de Morango" loading="lazy">
+                    </div>
+                    <div class="card-corpo">
+                        <h3>Cheesecake de Morango</h3>
+                        <p>Base crocante de biscoito, creme de queijo leve e calda artesanal de morangos frescos da estação.</p>
+                        <div class="card-rodape">
+                            <span class="preco">R$ 75<small>,00</small></span>
+                            <a href="#contato" class="botao botao--pequeno">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto animar">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1510878939921-8b093ff5952d?w=600&q=80" alt="Cupcakes Decorados" loading="lazy">
+                    </div>
+                    <div class="card-corpo">
+                        <h3>Cupcakes Decorados</h3>
+                        <p>Kit com 4 cupcakes personalizados. Massa de baunilha com recheio de doce de leite e glacê real.</p>
+                        <div class="card-rodape">
+                            <span class="preco">R$ 32<small>,00</small></span>
+                            <a href="#contato" class="botao botao--pequeno">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto animar">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&q=80" alt="Torta de Limão" loading="lazy">
+                        <span class="card-tag card-tag--novo">Novidade</span>
+                    </div>
+                    <div class="card-corpo">
+                        <h3>Torta de Limão Siciliano</h3>
+                        <p>Creme azedinho de limão siciliano em uma base de massa sablée amanteigada. Leve e refrescante.</p>
+                        <div class="card-rodape">
+                            <span class="preco">R$ 70<small>,00</small></span>
+                            <a href="#contato" class="botao botao--pequeno">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto animar">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Macarons Franceses" loading="lazy">
+                    </div>
+                    <div class="card-corpo">
+                        <h3>Macarons Franceses</h3>
+                        <p>Caixinha com 6 macarons nos sabores: framboesa, pistache, baunilha, chocolate, caramelo e café.</p>
+                        <div class="card-rodape">
+                            <span class="preco">R$ 48<small>,00</small></span>
+                            <a href="#contato" class="botao botao--pequeno">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto animar">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1464195244916-405fa0a82545?w=600&q=80" alt="Bolo Naked de Frutas" loading="lazy">
+                    </div>
+                    <div class="card-corpo">
+                        <h3>Naked Cake de Frutas</h3>
+                        <p>Bolo semi-nu com camadas de creme de mascarpone, frutas vermelhas frescas e toque de mel.</p>
+                        <div class="card-rodape">
+                            <span class="preco">R$ 110<small>,00</small></span>
+                            <a href="#contato" class="botao botao--pequeno">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ===== DIFERENCIAIS ===== -->
+        <section class="diferenciais-secao" aria-label="Nossos diferenciais">
+            <div class="diferenciais-grid">
+                <div class="diferencial animar">
+                    <span class="diferencial-icone" aria-hidden="true">🌾</span>
+                    <h3>Ingredientes Naturais</h3>
+                    <p>Sem conservantes artificiais. Usamos ingredientes frescos e selecionados em cada receita.</p>
+                </div>
+                <div class="diferencial animar">
+                    <span class="diferencial-icone" aria-hidden="true">🎂</span>
+                    <h3>Feito sob Encomenda</h3>
+                    <p>Cada bolo é preparado especialmente para você, garantindo frescor e qualidade máxima.</p>
+                </div>
+                <div class="diferencial animar">
+                    <span class="diferencial-icone" aria-hidden="true">🚚</span>
+                    <h3>Entrega Garantida</h3>
+                    <p>Entregamos com cuidado especial para que seu doce chegue perfeito até a sua porta.</p>
+                </div>
+                <div class="diferencial animar">
+                    <span class="diferencial-icone" aria-hidden="true">💌</span>
+                    <h3>Personalizações</h3>
+                    <p>Personalizamos sabores, decorações e tamanhos para tornar cada ocasião especial.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SOBRE ===== -->
+        <section id="sobre" class="sobre-secao">
+            <div class="sobre-imagem animar">
+                <img src="https://images.unsplash.com/photo-1556206079-747a7a424d3d?w=700&q=80" alt="Confeiteira trabalhando com carinho na decoração de um bolo artesanal">
+                <div class="sobre-num">
+                    <strong>+500</strong>
+                    <p>bolos entregues</p>
+                </div>
+            </div>
+            <div class="sobre-texto animar">
+                <p class="secao-label">Nossa História</p>
+                <h2>Nascida na cozinha de casa, <em>crescida com amor</em></h2>
+                <p>A <strong>Doces Sonhos</strong> nasceu de uma paixão por transformar ingredientes simples em momentos inesquecíveis. Tudo começou testando receitas de família, com muito amor, açúcar e uma pitada de ousadia.</p>
+                <p>Hoje, nossa missão é levar felicidade em forma de doces para a sua mesa — mantendo o mesmo cuidado artesanal e o sabor de "feito em casa" que nos trouxe até aqui.</p>
+                <ul class="sobre-lista">
+                    <li><span aria-hidden="true">✦</span> Receitas desenvolvidas por confeiteira formada</li>
+                    <li><span aria-hidden="true">✦</span> Ingredientes frescos comprados toda semana</li>
+                    <li><span aria-hidden="true">✦</span> Mais de 6 anos de experiência em confeitaria fina</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== CONTATO ===== -->
+        <section id="contato" class="contato-secao">
+            <div class="secao-cabecalho animar">
+                <p class="secao-label">Fale Conosco</p>
+                <h2>Faça sua Encomenda</h2>
+                <p class="secao-desc">Entre em contato para pedidos especiais, dúvidas ou para nos visitar. Adoramos receber você!</p>
+            </div>
+
+            <div class="contato-container">
+                <div class="contato-info animar">
+                    <h3>Venha nos visitar</h3>
+                    <ul class="contato-lista">
+                        <li>
+                            <span class="contato-icone" aria-hidden="true">📍</span>
+                            <div>
+                                <strong>Endereço</strong>
+                                <p>Rua dos Brigadeiros, 123 — Centro</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contato-icone" aria-hidden="true">📞</span>
+                            <div>
+                                <strong>Telefone & WhatsApp</strong>
+                                <p>(11) 99999-9999</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contato-icone" aria-hidden="true">✉️</span>
+                            <div>
+                                <strong>E-mail</strong>
+                                <p>ola@docessonhos.com.br</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contato-icone" aria-hidden="true">🕒</span>
+                            <div>
+                                <strong>Horário de Funcionamento</strong>
+                                <p>Seg a Sáb: 09:00 às 18:00</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="contato-form animar" novalidate>
+                    <div class="form-grupo">
+                        <label for="nome">Seu nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Maria da Silva" required autocomplete="name">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="email">Seu e-mail</label>
+                        <input type="email" id="email" name="email" placeholder="maria@email.com" required autocomplete="email">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="assunto">
+                            <option value="">Selecione um assunto…</option>
+                            <option>Pedido de bolo</option>
+                            <option>Encomenda especial</option>
+                            <option>Dúvida sobre produtos</option>
+                            <option>Outro assunto</option>
+                        </select>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="mensagem">Sua mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conta pra gente o que você precisa..." required></textarea>
+                    </div>
+                    <button type="submit" class="botao botao--primario botao--full">Enviar Mensagem ✦</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== RODAPÉ ===== -->
+    <footer class="rodape">
+        <div class="rodape-topo">
+            <div class="logo">
+                <span class="logo-icone" aria-hidden="true">✦</span>
+                <span class="logo-texto">Doces Sonhos</span>
+            </div>
+            <p>Confeitaria artesanal feita com amor e ingredientes selecionados.</p>
+        </div>
+        <div class="rodape-info">
+            <p>📍 Rua dos Brigadeiros, 123 — Centro</p>
+            <p>📞 (11) 99999-9999 &nbsp;·&nbsp; ✉️ ola@docessonhos.com.br</p>
+        </div>
+        <p class="rodape-copy">© 2025 Confeitaria Doces Sonhos — Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../public/js/app.js"></script>
+</body>
+</html>

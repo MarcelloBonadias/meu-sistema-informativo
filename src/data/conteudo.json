@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "categoria": "Bolos",
+        "titulo": "Bolo Supremo de Chocolate",
+        "descricao": "Massa fofinha, recheio cremoso de brigadeiro gourmet e cobertura de ganache belga derretido.",
+        "preco": 85.00,
+        "tag": "Mais Pedido",
+        "imagem": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80",
+        "destaque": true
+    },
+    {
+        "id": 2,
+        "categoria": "Tortas",
+        "titulo": "Cheesecake de Morango",
+        "descricao": "Base crocante de biscoito, creme de queijo leve e calda artesanal de morangos frescos da estação.",
+        "preco": 75.00,
+        "tag": null,
+        "imagem": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80",
+        "destaque": false
+    },
+    {
+        "id": 3,
+        "categoria": "Doces",
+        "titulo": "Cupcakes Decorados",
+        "descricao": "Kit com 4 cupcakes personalizados. Massa de baunilha com recheio de doce de leite e glacê real.",
+        "preco": 32.00,
+        "tag": null,
+        "imagem": "https://images.unsplash.com/photo-1510878939921-8b093ff5952d?w=600&q=80",
+        "destaque": false
+    },
+    {
+        "id": 4,
+        "categoria": "Tortas",
+        "titulo": "Torta de Limão Siciliano",
+        "descricao": "Creme azedinho de limão siciliano em uma base de massa sablée amanteigada. Leve e refrescante.",
+        "preco": 70.00,
+        "tag": "Novidade",
+        "imagem": "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&q=80",
+        "destaque": false
+    },
+    {
+        "id": 5,
+        "categoria": "Doces Finos",
+        "titulo": "Macarons Franceses",
+        "descricao": "Caixinha com 6 macarons nos sabores: framboesa, pistache, baunilha, chocolate, caramelo e café.",
+        "preco": 48.00,
+        "tag": null,
+        "imagem": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80",
+        "destaque": false
+    },
+    {
+        "id": 6,
+        "categoria": "Bolos",
+        "titulo": "Naked Cake de Frutas",
+        "descricao": "Bolo semi-nu com camadas de creme de mascarpone, frutas vermelhas frescas e toque de mel.",
+        "preco": 110.00,
+        "tag": null,
+        "imagem": "https://images.unsplash.com/photo-1464195244916-405fa0a82545?w=600&q=80",
+        "destaque": false
+    }
+]
